@@ -1,11 +1,11 @@
 Dados do aluno
 
--Primeiro Nome:
--Profissão:
--Cidade:
--O que faz nas horas vaga:
--Feedback sobre o curso Qualidade de Software:
--Feedback sobre a plataforma de estudo da EBAC:
+-Primeiro Nome: Larissa
+-Profissão: Estudante
+-Cidade: Lambari - MG
+-O que faz nas horas vaga: Atividades fisicas, familia e shopee.
+-Feedback sobre o curso Qualidade de Software: Completo e desafiador.
+-Feedback sobre a plataforma de estudo da EBAC: Otima, facil e pratica.
 
 Obrigado!!!
 
